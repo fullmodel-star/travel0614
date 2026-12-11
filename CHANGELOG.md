@@ -4,6 +4,11 @@
 > 版本以 `sw.js` 的快取編號為準（`travel-itinerary-vNN`），每次改版 +1；使用者重開會跳「🔄 有新版本行程」橫幅。
 > 發版提醒：每次改 `index.html`／地圖 HTML 後，記得把 `sw.js` 的 `CACHE_NAME` 編號 +1。
 
+- 2026-12-11 · v40（安裝圖示換 GPT 插畫光影版；push 上線，GitHub Pages）：
+  - **為什麼**：老闆 2026-12-11 核准旅遊系列改用 GPT 插畫 icon（品牌規範 v6 第六節通則）。本支原本是「沿用自帶 icon」的例外，這次一併換成系列一致的新圖：紅色登山小火車，海藍底（旅遊系列 `#3F6C85`）＋上亮下暗光線＋柔和陰影，底部 RIDGELINE＋分隔線。
+  - **換了**：icon-192／512／maskable-512、apple-touch-icon、favicon.svg、icon.svg（內嵌圖片的 SVG）。正式檔新建於 `05_品牌資源/03_App圖示_正式檔/02_安裝icon_其他家族/swissitaly/`，產生器 `99_生成腳本與字型/other/GPT插畫_旅遊_20261211/produce_v2.py`。⚠ 本資料夾的 `generate_icons.py` 是舊產生器，不要再跑（會蓋回舊圖）。
+  - **sw**：travel-itinerary-v39 → v40。行程內容沒動。品牌檢核 0 FAIL。
+
 - 2026-10-22 · v39（Komoot 風換皮；已 commit 6935308 並 **push 上線**，GitHub Pages）：
   - **為什麼**：老闆 10-21 裁示三系列家族一致——「整體配色、文章質感、UI/UX 都要像 Komoot」，302 旅程記錄 v43 先改完，300／301 跟進。這一版**取代** 10-19 v34 的「護照手帳」方向（護照層 CSS 留在檔案裡，被最後新增的 Komoot 層蓋掉；變數名沿用，所以舊規則自動換色）。
   - **色票**（直接用 Komoot 色值，只用色票不用它的 logo 與名字）：淺色 底 #FAF9F4／卡 #FFFFFF／線 #E0DBCE／墨 #1C1A18／次要字 #5C5852／橄欖綠 #4F6814（按下 #404823）／橘 文字 #A3470A、圖形 #E35F0C（Komoot 原橘 #EE6B17 在紙上只有 2.95:1 對比，照 302 降一階）；深色 底 #1C1A18／卡 #2A2724／線 #3C3833／字 #F5F3EC／次要 #B5AFA5／綠 #9DBF4A／橘 #F0A05A。網址列 theme-color 淺 #FAF9F4／深 #1C1A18。

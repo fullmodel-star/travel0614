@@ -47,7 +47,7 @@
   });
 })();
 /* RL_FRESH_END */
-const CACHE_NAME = 'travel-itinerary-v39';
+const CACHE_NAME = 'travel-itinerary-v40'; // 2026-12-11：安裝圖示換 GPT 插畫光影版＋分享卡
 const ASSETS = [
   './',
   './index.html',
