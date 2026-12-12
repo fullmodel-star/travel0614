@@ -4,6 +4,10 @@
 > 版本以 `sw.js` 的快取編號為準（`travel-itinerary-vNN`），每次改版 +1；使用者重開會跳「🔄 有新版本行程」橫幅。
 > 發版提醒：每次改 `index.html`／地圖 HTML 後，記得把 `sw.js` 的 `CACHE_NAME` 編號 +1。
 
+- 2026-12-13 · v42（安裝圖示換新：署名 RIDGELINE 放大到 8%、主圖大小統一；push 上線，GitHub Pages）：
+  - **換了**：icon-192／512／maskable-512、apple-touch-icon（`sync_app_icons.py` 依畫面比對換成新正式檔）、favicon.svg／icon.svg（內嵌 128px 去字圖換新）。正式檔＝`02_安裝icon_其他家族/swissitaly/`，舊版備份在同層 `_backup_署名8統一大小前_20261213/`。本支沒有分享卡。
+  - **sw**：travel-itinerary-v41 → v42。行程內容沒動。
+
 - 2026-12-12 · v41（開場畫面 D 專屬插畫版，每次開啟都出現；push 上線，GitHub Pages）：
   - **為什麼**：老闆 2026-12-12「日常、健康、旅遊、商務都可以」放開場，且每次開啟都要。用開場母版 `04_管理工具\08_開場畫面母版` D 版（`configs/301.json`、`d/301.css`；`python inject.py 301` 注入 index.html 兩區塊）。
   - **畫面**：主圖 `splash-art.webp`（GPT 義大利湖區＋瑞士雪山、九重葛；828×1242、116KB）；題字＝藍底義式明信片「SVIZZERA · ITALIA／瑞士義大利／旅遊行程／2026 · 12 晚 14 天」＋紅色 2026 郵戳，中文系統宋體、英文 Satoshi（本支 vendor）；底部 RIDGELINE。深色照 App 手動深淺（localStorage theme）或系統，深色開場底＝`#1C1A18`。

@@ -47,7 +47,7 @@
   });
 })();
 /* RL_FRESH_END */
-const CACHE_NAME = 'travel-itinerary-v41'; // 2026-12-12：開場畫面（RL_SPLASH D 專屬插畫版，每次開啟都出現）＋ splash-art.webp 預先快取。上一版：2026-12-11：安裝圖示換 GPT 插畫光影版＋分享卡
+const CACHE_NAME = 'travel-itinerary-v42'; // 2026-12-13：安裝圖示換新（署名放大、主圖大小統一）。上一版： 2026-12-12：開場畫面（RL_SPLASH D 專屬插畫版，每次開啟都出現）＋ splash-art.webp 預先快取。上一版：2026-12-11：安裝圖示換 GPT 插畫光影版＋分享卡
 const ASSETS = [
   './',
   './index.html',
