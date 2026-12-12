@@ -4,6 +4,12 @@
 > 版本以 `sw.js` 的快取編號為準（`travel-itinerary-vNN`），每次改版 +1；使用者重開會跳「🔄 有新版本行程」橫幅。
 > 發版提醒：每次改 `index.html`／地圖 HTML 後，記得把 `sw.js` 的 `CACHE_NAME` 編號 +1。
 
+- 2026-12-12 · v41（開場畫面 D 專屬插畫版，每次開啟都出現；push 上線，GitHub Pages）：
+  - **為什麼**：老闆 2026-12-12「日常、健康、旅遊、商務都可以」放開場，且每次開啟都要。用開場母版 `04_管理工具\08_開場畫面母版` D 版（`configs/301.json`、`d/301.css`；`python inject.py 301` 注入 index.html 兩區塊）。
+  - **畫面**：主圖 `splash-art.webp`（GPT 義大利湖區＋瑞士雪山、九重葛；828×1242、116KB）；題字＝藍底義式明信片「SVIZZERA · ITALIA／瑞士義大利／旅遊行程／2026 · 12 晚 14 天」＋紅色 2026 郵戳，中文系統宋體、英文 Satoshi（本支 vendor）；底部 RIDGELINE。深色照 App 手動深淺（localStorage theme）或系統，深色開場底＝`#1C1A18`。
+  - **改了**：index.html（只多開場兩區塊）、sw.js（v41、預先快取加 splash-art.webp）、新增 splash-art.webp。行程內容沒動。
+  - **驗證**：開場測試 14/14；`_tools/ui_tests.mjs` 84/0；品牌檢核 0 FAIL（5 WARN 皆原有：無 brand.config.json、未上架母網站、slug）。
+
 - 2026-12-11 · v40（安裝圖示換 GPT 插畫光影版；push 上線，GitHub Pages）：
   - **為什麼**：老闆 2026-12-11 核准旅遊系列改用 GPT 插畫 icon（品牌規範 v6 第六節通則）。本支原本是「沿用自帶 icon」的例外，這次一併換成系列一致的新圖：紅色登山小火車，海藍底（旅遊系列 `#3F6C85`）＋上亮下暗光線＋柔和陰影，底部 RIDGELINE＋分隔線。
   - **換了**：icon-192／512／maskable-512、apple-touch-icon、favicon.svg、icon.svg（內嵌圖片的 SVG）。正式檔新建於 `05_品牌資源/03_App圖示_正式檔/02_安裝icon_其他家族/swissitaly/`，產生器 `99_生成腳本與字型/other/GPT插畫_旅遊_20261211/produce_v2.py`。⚠ 本資料夾的 `generate_icons.py` 是舊產生器，不要再跑（會蓋回舊圖）。

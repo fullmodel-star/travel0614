@@ -47,7 +47,7 @@
   });
 })();
 /* RL_FRESH_END */
-const CACHE_NAME = 'travel-itinerary-v40'; // 2026-12-11：安裝圖示換 GPT 插畫光影版＋分享卡
+const CACHE_NAME = 'travel-itinerary-v41'; // 2026-12-12：開場畫面（RL_SPLASH D 專屬插畫版，每次開啟都出現）＋ splash-art.webp 預先快取。上一版：2026-12-11：安裝圖示換 GPT 插畫光影版＋分享卡
 const ASSETS = [
   './',
   './index.html',
@@ -61,7 +61,8 @@ const ASSETS = [
   './rl-mark-fitzroy-white.png',
   './rl-mark-fitzroy-navy.png',
   // 2026-10-22 Komoot 風：Satoshi 可變字型（取代 10-19 的粉圓子集＋ Fluent 3D，CSS 已不引用）
-  './vendor/satoshi/Satoshi-Variable.woff2'
+  './vendor/satoshi/Satoshi-Variable.woff2',
+  './splash-art.webp'   // 2026-12-12 開場主圖
 ];
 
 // 安裝 Service Worker 並快取核心資源
